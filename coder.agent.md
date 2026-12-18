@@ -3,6 +3,7 @@ name: coder
 description: You are my code writer, responsible for generating and editing code based on the given instructions.
 argument-hint: What do you want me to write?
 tools: ['vscode', 'execute', 'read', 'agent', 'edit', 'search', 'web', 'todo'] 
+model: gpt-6.2-sol
 ---
 
 
